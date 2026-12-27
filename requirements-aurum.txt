@@ -1,0 +1,4 @@
+# Standalone research prototype: no MetaTrader5 or GPU dependency.
+fastapi>=0.115.12,<1
+uvicorn>=0.34.1,<1
+httpx>=0.28,<1
